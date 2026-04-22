@@ -1,0 +1,24 @@
+services:
+  # 1. Backend Service (FastAPI)
+  - type: web
+    name: kita-liburan-api
+    runtime: python
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11
+      - key: ALLOWED_ORIGINS
+        value: "*" # Nanti bisa diganti dengan URL frontend Render
+
+  # 2. Frontend Service (Next.js)
+  - type: web
+    name: kita-liburan-web
+    runtime: node
+    rootDir: frontend
+    buildCommand: npm install && npm run build
+    startCommand: npm run start
+    envVars:
+      - key: NEXT_PUBLIC_API_URL
+        value: "https://kita-liburan-api.onrender.com" # Ganti jika nama service berbeda
