@@ -1,0 +1,39 @@
+{
+  "nav": {
+    "home": "Home",
+    "explore": "Explore",
+    "packages": "Packages"
+  },
+  "home": {
+    "hero_title": "Discover Your Dream Destination",
+    "hero_subtitle": "Explore 437+ destinations across 5 major cities in Indonesia",
+    "search_placeholder": "Search destinations...",
+    "popular": "Popular Destinations",
+    "categories": "Tourism Categories"
+  },
+  "explore": {
+    "title": "Explore Tourism",
+    "filter": "Filter",
+    "sort_by": "Sort By",
+    "all_cities": "All Cities",
+    "all_categories": "All Categories",
+    "price_range": "Price Range",
+    "free": "Free",
+    "no_results": "No results found"
+  },
+  "place": {
+    "rating": "Rating",
+    "price": "Price",
+    "duration": "Duration",
+    "location": "Location",
+    "description": "Description",
+    "similar": "Similar Destinations",
+    "free": "Free"
+  },
+  "stats": {
+    "total_places": "Total Places",
+    "total_cities": "Total Cities",
+    "total_categories": "Categories",
+    "avg_rating": "Average Rating"
+  }
+}

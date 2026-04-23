@@ -1,0 +1,39 @@
+{
+  "nav": {
+    "home": "Beranda",
+    "explore": "Jelajahi",
+    "packages": "Paket Wisata"
+  },
+  "home": {
+    "hero_title": "Temukan Destinasi Wisata Impianmu",
+    "hero_subtitle": "Jelajahi 437+ destinasi di 5 kota besar Indonesia",
+    "search_placeholder": "Cari destinasi wisata...",
+    "popular": "Destinasi Populer",
+    "categories": "Kategori Wisata"
+  },
+  "explore": {
+    "title": "Jelajahi Wisata",
+    "filter": "Filter",
+    "sort_by": "Urutkan",
+    "all_cities": "Semua Kota",
+    "all_categories": "Semua Kategori",
+    "price_range": "Rentang Harga",
+    "free": "Gratis",
+    "no_results": "Tidak ada hasil ditemukan"
+  },
+  "place": {
+    "rating": "Rating",
+    "price": "Harga",
+    "duration": "Durasi",
+    "location": "Lokasi",
+    "description": "Deskripsi",
+    "similar": "Destinasi Serupa",
+    "free": "Gratis"
+  },
+  "stats": {
+    "total_places": "Total Tempat",
+    "total_cities": "Total Kota",
+    "total_categories": "Kategori",
+    "avg_rating": "Rata-rata Rating"
+  }
+}
